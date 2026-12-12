@@ -354,6 +354,8 @@ Community SDKs and integrations:
 - [bkash-js](https://www.npmjs.com/package/bkash-js) - bKash web client. MIT.
 - [react-bangla-pay-icons](https://www.npmjs.com/package/react-bangla-pay-icons) - Bangladeshi payment brand icons as React components. MIT.
 - [bd-bank-routing](https://www.npmjs.com/package/bd-bank-routing) - BEFTN bank routing numbers as structured data. MIT.
+- [bd-bank-routing-mcp](https://github.com/MdHRShohel/bd-bank-routing-mcp) - MCP server that lets AI assistants look up, check and explain BEFTN routing numbers, with an eval suite that checks a model never invents one. MIT.
+- [react-bd-routing](https://github.com/MdHRShohel/react-bd-routing) - React input for Bangladeshi bank routing numbers that validates as you type, names the bank and branch, and catches a mismatched bank name. MIT.
 - [tutor-sslcommerz](https://github.com/hasinhayder/tutor-sslcommerz) - SSLCommerz payment gateway for Tutor LMS. ⚠️ No licence file.
 - [eps-gateway-nodejs](https://www.npmjs.com/package/eps-gateway-nodejs) - Node.js SDK for Dutch-Bangla Bank's EPS payment system. MIT.
 - [@dreygur/steadfast-api](https://www.npmjs.com/package/@dreygur/steadfast-api) - SDK for the Steadfast Courier API (parcel create, track, cancel). MIT.
