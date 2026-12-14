@@ -1524,6 +1524,30 @@
   "last_verified": "2026-11-06"
  },
  {
+  "name": "bd-bank-routing-mcp",
+  "url": "https://github.com/MdHRShohel/bd-bank-routing-mcp",
+  "description": "MCP server for looking up and checking BEFTN routing numbers, with an eval suite",
+  "license": "MIT",
+  "bd_connection": {
+   "tier": "A",
+   "evidence": "https://github.com/MdHRShohel (Dhaka)"
+  },
+  "section": "fintech",
+  "last_verified": "2026-12-12"
+ },
+ {
+  "name": "react-bd-routing",
+  "url": "https://github.com/MdHRShohel/react-bd-routing",
+  "description": "React input that validates Bangladeshi bank routing numbers and names the bank and branch",
+  "license": "MIT",
+  "bd_connection": {
+   "tier": "A",
+   "evidence": "https://github.com/MdHRShohel (Dhaka)"
+  },
+  "section": "fintech",
+  "last_verified": "2026-12-12"
+ },
+ {
   "name": "Voxcribe",
   "url": "https://github.com/Ratul345/Voxcribe",
   "description": "Local speech-to-text desktop app and CLI built on faster-whisper, tailored for Bengali transcription.",
