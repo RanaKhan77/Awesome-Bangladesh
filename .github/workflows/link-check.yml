@@ -27,12 +27,14 @@ jobs:
           #    they are checked manually during monthly verification passes
           #  - developer.aamarpay.com - live site, incomplete TLS chain on their side
           #    (GoGetSSL intermediate missing since Oct-2026 renewal); verified by hand
+          #  - developer.sslcommerz.com - live SSLCommerz dev portal that times out from every non-BD
+          #    vantage point tested (GitHub runners included); geo-fenced, verified by hand instead
           #  - nagad.com.bd / bb.org.bd / linkedin.com / banglaai.org - live sites that reject
           #    or geo-block CI runners (403/999/regional 404); verified by hand instead
           args: >-
             --verbose --no-progress --max-retries 3
             --cache --max-cache-age 2d
-            --exclude 'crates\.io|rubygems\.org|packagist\.org|npmjs\.com|\.gov\.bd|nagad\.com\.bd|bb\.org\.bd|linkedin\.com|banglaai\.org|developer\.aamarpay\.com'
+            --exclude 'crates\.io|rubygems\.org|packagist\.org|npmjs\.com|\.gov\.bd|nagad\.com\.bd|bb\.org\.bd|linkedin\.com|banglaai\.org|developer\.aamarpay\.com|developer\.sslcommerz\.com'
             './README.md' './docs/*.md' './CONTRIBUTING.md'
           fail: true
         env:
