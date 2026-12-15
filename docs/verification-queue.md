@@ -90,7 +90,6 @@ on scope (they distribute pirated streams); the rest are queued below, strongest
 
 | Item | What it is | What's missing | Where to look next |
 |---|---|---|---|
-| [afnan-samin/lipilab](https://github.com/afnan-samin/lipilab) | Online Bangla dictionary lab, hosted at lipilab.pro.bd | LICENSE file is all-rights-reserved | Instant entry if the maintainer relicences; watch for a licence change |
 | [OpenBangla/mul](https://github.com/OpenBangla/mul) | Bengali stemmer Rust crate (1.8k crate downloads) from the OpenBangla community | Low adoption vs our activity bar | Recheck adoption once downloads pass ~5k |
 | [shhossain/BanglaTTS](https://github.com/shhossain/BanglaTTS) | Offline Bangla text-to-speech by the BanglaSpeech2Text maintainer | No licence file | Licence addition; maintainer is already verified |
 | [banglatoolbox/banglatoolbox.github.io](https://github.com/banglatoolbox/banglatoolbox.github.io) | Bijoy to Unicode converter web app, Apache-2.0, BD maintainer, active | Low adoption; single-tool site | Recheck stars/usage after some growth |

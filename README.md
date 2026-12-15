@@ -254,7 +254,6 @@ Typesetting:
 - [Voxcribe](https://github.com/Ratul345/Voxcribe) - Local speech-to-text desktop app and CLI built on faster-whisper, tailored for Bengali transcription. MIT.
 - [Bangla Voice Clock](https://github.com/saifulmd0/bangla-voice-clock) - Desktop talking clock that speaks the time aloud in Bangla as said in Bangladesh; Flutter, offline. GPL-3.0.
 - [Kothon](https://github.com/tanvir-talha058/Kothon) - Offline Windows voice typer (Vosk) for Bangla, English and Banglish that types into any focused app. MIT.
-- [LipiLab (লিপিল্যাব)](https://github.com/afnan-samin/lipilab) - Free Bangla Unicode-to-Bijoy converter with DOCX round-trip that preserves formatting; fully client-side. proprietary (all rights reserved).
 - [Bengali Coreference under Low-Resource Constraints](https://github.com/zenith19/bengali-coref-low-resource) - Research code and data for Bengali coreference: 41 gold docs beat 141 mixed docs; 66.73 CoNLL F1 best result. MIT.
 - [Rickshaw Rong (রিকশা রং)](https://github.com/Teamz-Lab-LTD/rickshaw-rong-bangla-font) - Free OpenType-SVG color Bangla font painted in Dhaka rickshaw-art style; ships the .otf builds, specimen site and a Python build pipeline. OFL-1.1.
 - [Odri for Windows](https://github.com/odri-bn/odri-windows) - Native Windows TSF input method turning phonetic Latin typing into Bangla script in real time; ships an installer and prebuilt x64 releases. GPL-3.0.
@@ -486,7 +485,6 @@ Logistics, couriers and anti-fraud:
 - [FocusTube](https://github.com/mradifhassan/focus-tube-desktop) - Distraction-free YouTube client for HSC students in Bangladesh: 1,000+ curated OnnoRokom Pathshala videos, no ads or recommendations at all. AGPL-3.0.
 - [Bangla GPT APP](https://github.com/tanviruchahs2580/Bangla-GPT-APP) - NCTB-grounded Bangla AI tutor platform with five roles, streaming tutor chat, quizzes, school tenancy, child-safety moderation and PWA. MIT.
 - [FormBondhu (ফর্মবন্ধু)](https://github.com/ai-naymul/formbondhu) - Photograph a filled university form or dorkhast; open-weights Gemma finds what will get it rejected and explains each fix in Bangla/English. MIT.
-- [Just Imagine](https://github.com/mubinui/just-imagine) - Bilingual Bangla/English learning app where children talk with characters, build playable stories and join interactive STEM lessons. ⚠️ No licence file.
 - [TypeWithLearn (TypeLingo)](https://github.com/atikurrahmanxm/typelingo-learning-zone) - English-learning and touch-typing web platform with 3,000+ practice sentences, 130+ speed passages and Bengali translations. ⚠️ No licence file.
 - [JS Arena](https://github.com/Mostafijemon24/JS-Arena) - Bangla-first interactive JavaScript learning platform: 44-skill tree with lessons, quizzes, debugging challenges and interview prep. ⚠️ No licence file.
 - [TuitionHub](https://github.com/Razia-rosie/Tution-Hub) - Verified tutoring marketplace for Bangladesh: tutor and coaching-centre discovery, demo classes, schedules, homework, grades, diaries. ⚠️ No licence file.
