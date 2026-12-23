@@ -6,7 +6,7 @@
 
 The everyday toolbox: libraries, CLI utilities and frameworks that Bangladeshi developers build with and ship. Most are cross-platform and permissively licensed, so you can drop them straight into commercial work. Every entry has a maintainer we could verify as Bangladeshi (at home or diaspora) or a product explicitly built for Bangladesh. Registry-published packages here (npm, crates.io, PyPI, Packagist, RubyGems) are checked against the live registry, not just the repository.
 
-**27 verified entries** · Last verified: 2026-11-06 · Rules: [curation policy](../curation-policy.md)
+**28 verified entries** · Last verified: 2026-11-06 · Rules: [curation policy](../curation-policy.md)
 
 ## The full table
 
@@ -36,6 +36,7 @@ The everyday toolbox: libraries, CLI utilities and frameworks that Bangladeshi d
 | [BN Script](https://github.com/sayedrisat/bnscript) | Bangla-inspired programming language that compiles to JavaScript, with runtime, CLI, REPL, tests and a VS Code extension — "A Bangla-inspired programming language that compiles to JavaScript, with a runtime, command-line tools, an interactive REPL, and a VS Code extension" — runnable via node src/cli.js run.. | MIT | 🔵 BD org / for-BD |
 | [ibus-bornona](https://github.com/rmahbub01/ibus-bornona) | Native Rust IBus input engine implementing the Bornona Bengali keyboard layout for Linux, with Alt+Space switching and layout viewer — "a native, lightweight Bengali input method engine for IBus implementing the Bornona (বর্ণনা) fixed layout in pure Rust" with one-command install script.. | GPL-3.0 | 🔵 BD org / for-BD |
 | [bangla-i18n](https://github.com/AkibUllah/bangla-i18n-toolkit) | Zero-dependency TypeScript toolkit for Bangla/English products: numerals, Taka formatting, dates, plurals, phone and NID checks. | MIT | 🟢 BD-based |
+| [pg-cron-local-time](https://github.com/Asif-Alam1/pg-cron-local-time) | Turns a local time into a pg_cron schedule that stays at that time when the clocks change. pg_cron runs in GMT, so a job set for 9am drifts by an hour in countries with daylight saving. | MIT | 🟡 Diaspora |
 | [bd-divisions-to-unions](https://www.npmjs.com/package/bd-divisions-to-unions) | Complete Bangladesh administrative hierarchy: divisions to unions. | ⚠️ Licence unspecified | 🔵 BD org / for-BD |
 | [bangladesh-districts-upazilas](https://www.npmjs.com/package/bangladesh-districts-upazilas) | All 8 divisions, 64 districts and 495 upazilas of Bangladesh with data. | ⚠️ Licence unspecified | 🔵 BD org / for-BD |
 | [@nodibyte/bd-utils](https://www.npmjs.com/package/@nodibyte/bd-utils) | Bangladeshi mobile-number validation and Bangla digit parsing, zero deps. | ⚠️ Licence unspecified | 🔵 BD org / for-BD |
