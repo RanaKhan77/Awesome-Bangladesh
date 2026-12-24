@@ -6,7 +6,7 @@
 
 Open-source apps Bangladeshi people actually run: mess and household management, community platforms, publishing tools and the small utilities of daily life. Not developer libraries — these are finished products you install, self-host or open in a browser. Every entry ships working code and a Bangladesh connection we verified; the everyday-apps bar is deliberately high because this category attracts demo-ware.
 
-**8 verified entries** · Last verified: 2026-11-06 · Rules: [curation policy](../curation-policy.md)
+**9 verified entries** · Last verified: 2026-11-06 · Rules: [curation policy](../curation-policy.md)
 
 ## The full table
 
@@ -19,6 +19,7 @@ Open-source apps Bangladeshi people actually run: mess and household management,
 | [News Photocard Generator](https://github.com/mmrtonmoybd/news-photocard-generator) | Laravel 11 web app for creating branded, shareable Bangla news photocards with frames, Bangla-calendar dates and SSLCommerz payments — "It supports Bangla text and dates, and paid packages through SSLCommerz. Built with Laravel 11 and Filament 3" with admin panel and tests.. | ⚠️ No licence file | 🟢 BD-based |
 | [Newspaper Office Management](https://github.com/mmrtonmoybd/newspaper-office-management) | Laravel back-office for newspaper offices: advertisement registers, Bangla cash books, press materials and circulation, with permissions — "Staff record advertisements, cash book income and expenses, press materials, and circulation in one place... The data entry screens are in Bangla" — আ/ন and আ/স registers.. | ⚠️ No licence file | 🟢 BD-based |
 | [MessMate BD](https://github.com/Majortarif/messmate-bd) | All-in-one PWA for bachelors in Dhaka: mess (shared housing) management, money tracking and housing search, in Bangla and English — "The all-in-one life platform for bachelors in Dhaka... ঢাকার ব্যাচেলরদের মেস, টাকা, বাসা আর একা থাকার দিনগুলোর সঙ্গী" — Supabase RLS, CI, live app.. | ⚠️ No licence file | 🟢 BD-based |
+| [Nabbo](https://github.com/saha-likhon/Nabbo) | Free video and audio downloader for Android covering 1,000+ websites, with playlist support and no ads or account. | GPL-3.0 | BD-based |
 | [90s Kid BD (নব্বইয়ের শিশু)](https://github.com/dhrupo/90skidbd) | Bangla nostalgia checklist of 1990s Bangladesh: tick 60 memories in 6 chapters, get a shareable SSC-style marksheet, challenge friends — "A Bangla nostalgia checklist for people who grew up in 1990s–early 2000s Bangladesh... a 1080×1350 মার্কশিট image shows your marks per subject" — Cloudflare Workers + Playwright tests.. | ⚠️ No licence file | 🟢 BD-based |
 
 ## Editor's picks
