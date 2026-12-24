@@ -6,7 +6,7 @@
 
 The everyday toolbox: libraries, CLI utilities and frameworks that Bangladeshi developers build with and ship. Most are cross-platform and permissively licensed, so you can drop them straight into commercial work. Every entry has a maintainer we could verify as Bangladeshi (at home or diaspora) or a product explicitly built for Bangladesh. Registry-published packages here (npm, crates.io, PyPI, Packagist, RubyGems) are checked against the live registry, not just the repository.
 
-**27 verified entries** · Last verified: 2026-11-06 · Rules: [curation policy](../curation-policy.md)
+**28 verified entries** · Last verified: 2026-11-06 · Rules: [curation policy](../curation-policy.md)
 
 ## The full table
 
@@ -26,6 +26,7 @@ The everyday toolbox: libraries, CLI utilities and frameworks that Bangladeshi d
 | [BornoMala (বর্ণমালা)](https://github.com/asmkhalid111/BornoMala) | Rust Bangla input platform for Windows (TSF) and Linux (Fcitx5) unifying phonetic, National, Probhat, Bijoy — unifies multiple Bangla typing layouts - Phonetic transliteration, National (Jatiyo), Probhat, and Bijoy - behind a shared, high-performance Rust core. | MIT OR Apache-2.0 | 🔵 BD org / for-BD |
 | [BornoFree (বর্ণফ্রি)](https://github.com/maruf7705/BornoFree) | Pure-Rust Bengali typing engine and input method for Windows and Arch Linux, no legacy .NET dependencies — high-performance, open-source Bengali input method and typing engine engineered in pure Rust ... eliminates typing latency, removes dependencies on legacy runtime frameworks. | MIT | 🔵 BD org / for-BD |
 | [Humming Keyboard](https://github.com/muhib-karim/humming-keyboard) | Privacy-first Android keyboard with offline voice typing and Avro/Ridmik-style Bangla phonetic typing — bangla phonetic typing: add Bengali with a QWERTY layout and type the way Avro and Ridmik users do (ami bangla likhi -> আমি বাংলা লিখি). | Apache-2.0 | 🔵 BD org / for-BD |
+| [Nokshi Keyboard](https://github.com/saha-likhon/Nokshi-Keyboard) | Free, ad-free Bengali keyboard for Android with Avro phonetic, Jatiya and Probhat layouts, themes, glide typing, GIFs and voice typing. | Apache-2.0 | BD-based |
 | [BanglaFlow (বাংলাফ্লো)](https://github.com/MillatSakib/BanglaFlow-Bangla-Phonetic-Keyboard-for-linux) | Native Bengali phonetic input method for Linux (IBus/GNOME) with a longest-match phonetic tokenizer — system-wide Bengali phonetic input method ... without background key-sniffing daemons or simulated backspace hacks; debian/snap packaging. | GPL-3.0 | 🟢 BD-based |
 | [ToolGhor (টুলঘর)](https://github.com/ashifurrahmanbadhon/toolghor) | 27 in-browser tools (PDF, image, QR, calculators) in a privacy-first Next.js site with Bangla/English UI — 27 everyday tools across 6 categories with 100% in-browser processing, multi-language support (Bangla & English), admin console. | MIT | 🟢 BD-based |
 | [Savx F4 WiFi Logger](https://github.com/Jewel-iitdu/savx-inverter-wifi-logger) | ESP32-S3 firmware plus web app that logs Savx F4 solar inverter data (sold in BD) with Bangla Telegram alerts — the model sold in Bangladesh under 'Brands of IPS Bazar' ... alerts on Telegram (in Bangla) and by e-mail; built and running on a real Savx F4. | MIT | 🟢 BD-based |
