@@ -533,6 +533,7 @@ Communities and organisations:
 - [News Photocard Generator](https://github.com/mmrtonmoybd/news-photocard-generator) - Laravel 11 web app for creating branded, shareable Bangla news photocards with frames, Bangla-calendar dates and SSLCommerz payments. ⚠️ No licence file.
 - [Newspaper Office Management](https://github.com/mmrtonmoybd/newspaper-office-management) - Laravel back-office for newspaper offices: advertisement registers, Bangla cash books, press materials and circulation, with permissions. ⚠️ No licence file.
 - [MessMate BD](https://github.com/Majortarif/messmate-bd) - All-in-one PWA for bachelors in Dhaka: mess (shared housing) management, money tracking and housing search, in Bangla and English. ⚠️ No licence file.
+- [Nabbo](https://github.com/saha-likhon/Nabbo) - Free video and audio downloader for Android covering 1,000+ websites, with playlist support and no ads or account. GPL-3.0.
 - [90s Kid BD (নব্বইয়ের শিশু)](https://github.com/dhrupo/90skidbd) - Bangla nostalgia checklist of 1990s Bangladesh: tick 60 memories in 6 chapters, get a shareable SSC-style marksheet, challenge friends. ⚠️ No licence file.
 
 ## 🏪 Developer services (not open)
