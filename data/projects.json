@@ -1,5 +1,17 @@
 [
  {
+  "name": "Nabbo",
+  "url": "https://github.com/saha-likhon/Nabbo",
+  "description": "Free video and audio downloader for Android covering 1,000+ websites, with playlist support and no ads or account",
+  "license": "GPL-3.0",
+  "bd_connection": {
+    "tier": "A",
+    "evidence": "https://github.com/saha-likhon (Sherpur, Bangladesh)"
+  },
+  "section": "everyday-apps",
+  "last_verified": "2026-12-25"
+},
+{
   "name": "DownGit",
   "url": "https://github.com/MinhasKamal/DownGit",
   "description": "Download any GitHub directory or file as a zip archive",
