@@ -1,5 +1,17 @@
 [
  {
+  "name": "Nokshi Keyboard",
+  "url": "https://github.com/saha-likhon/Nokshi-Keyboard",
+  "description": "Free, ad-free Bengali keyboard for Android with Avro phonetic, Jatiya and Probhat layouts, themes, glide typing, GIFs and voice typing",
+  "license": "Apache-2.0",
+  "bd_connection": {
+    "tier": "A",
+    "evidence": "https://github.com/saha-likhon (Sherpur, Bangladesh)"
+  },
+  "section": "developer-tools",
+  "last_verified": "2026-12-25"
+},
+{
   "name": "DownGit",
   "url": "https://github.com/MinhasKamal/DownGit",
   "description": "Download any GitHub directory or file as a zip archive",
