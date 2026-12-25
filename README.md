@@ -72,6 +72,7 @@ scope and eligibility rules first.
 - [BN Script](https://github.com/sayedrisat/bnscript) - Bangla-inspired programming language that compiles to JavaScript, with runtime, CLI, REPL, tests and a VS Code extension. MIT.
 - [ibus-bornona](https://github.com/rmahbub01/ibus-bornona) - Native Rust IBus input engine implementing the Bornona Bengali keyboard layout for Linux, with Alt+Space switching and layout viewer. GPL-3.0.
 - [bangla-i18n](https://github.com/AkibUllah/bangla-i18n-toolkit) - Zero-dependency TypeScript toolkit for Bangla/English products: numerals, Taka formatting, dates, plurals, phone and NID checks. MIT.
+- [pg-cron-local-time](https://github.com/Asif-Alam1/pg-cron-local-time) - Turns a local time into a pg_cron schedule that stays at that time when the clocks change. MIT.
 - [bd-divisions-to-unions](https://www.npmjs.com/package/bd-divisions-to-unions) - Complete Bangladesh administrative hierarchy: divisions to unions. ⚠️ Licence unspecified (see registry page).
 - [bangladesh-districts-upazilas](https://www.npmjs.com/package/bangladesh-districts-upazilas) - All 8 divisions, 64 districts and 495 upazilas of Bangladesh with data. ⚠️ Licence unspecified (see registry page).
 - [@nodibyte/bd-utils](https://www.npmjs.com/package/@nodibyte/bd-utils) - Bangladeshi mobile-number validation and Bangla digit parsing, zero deps. ⚠️ Licence unspecified (see registry page).

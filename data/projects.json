@@ -1308,6 +1308,18 @@
   "last_verified": "2026-11-06"
  },
  {
+  "name": "pg-cron-local-time",
+  "url": "https://github.com/Asif-Alam1/pg-cron-local-time",
+  "description": "Turns a local time into a pg_cron schedule that stays at that time when the clocks change",
+  "license": "MIT",
+  "bd_connection": {
+   "tier": "B",
+   "evidence": "https://github.com/Asif-Alam1 (Beirut, from Bangladesh)"
+  },
+  "section": "developer-tools",
+  "last_verified": "2026-12-23"
+ },
+ {
   "name": "Bangladesh Tax Calculator",
   "url": "https://github.com/nadimtuhin/tax-calculator",
   "description": "Browser app that computes Bangladeshi income tax for salaried people, comparing FY 2025-26 vs 2026-27 rules.",
