@@ -6,7 +6,7 @@
 
 Everything that makes Bangla work on computers: keyboards and input methods, Unicode-Bijoy conversion, normalizers, tokenizers, spell checkers, PDF generation and full NLP stacks. This is the deepest section of Bangladeshi open source — the Avro phonetic lineage alone spans two decades of maintained forks, from the original OmicronLab keyboard through today's Rust engines. Licences matter here and are stated per entry; the BUET research models with non-commercial terms live in the [AI/ML section](aiml.md) with their ⚠️ flags.
 
-**73 verified entries** · Last verified: 2026-11-06 · Rules: [curation policy](../curation-policy.md)
+**74 verified entries** · Last verified: 2026-11-06 · Rules: [curation policy](../curation-policy.md)
 
 ## The full table
 
@@ -33,6 +33,7 @@ Everything that makes Bangla work on computers: keyboards and input methods, Uni
 | [obadh_engine](https://github.com/unmukto-org/obadh_engine) | Deterministic rule-based Roman-to-Bangla transliteration engine in Rust, powering the Obadh keyboards for Apple platforms (উবাধ = speech). | MIT | 🟡 Diaspora |
 | [bnlp](https://github.com/sagorbrur/bnlp) | Bangla natural language processing toolkit — tokenisation, stemming, POS tagging and NER in one Python package. | MIT | 🟢 BD-based |
 | [bnltk](https://github.com/asraf-patoary/bnltk) | Bangla NLP toolkit in Python — the NLTK-inspired take on the same stack. | MIT | 🟡 Diaspora |
+| [Bangla Humanizer](https://github.com/mdanikhasan-me/bangla-humanizer) | AI writing skill, Python script and punctuation checker, and MCP server for natural bn-BD and Banglish conversion. | MIT | 🟢 BD-based |
 | [BanglaSpeech2Text](https://github.com/shhossain/BanglaSpeech2Text) | Offline Bangla speech recognition — pip-installable, runs without cloud APIs, which matters for privacy and for poor connectivity alike. | Apache-2.0 | 🟢 BD-based |
 | [bangla-tts](https://github.com/zabir-nabil/bangla-tts) | Bangla text-to-speech research code — an older research entry kept for lineage (see also the VITS and Katha systems in [legacy](../../legacy.md)). | ⚠️ No licence file | 🟡 Diaspora |
 | [Nirmol](https://github.com/Sigmakib2/Nirmol) | Bangla slang detection dataset and API (নির্মল = clean) — content moderation tooling for Bangla platforms. | ⚠️ No licence file | see list |
