@@ -1,6 +1,18 @@
 [
  {
-  "name": "Nokshi Keyboard",
+  "name": "Keyora",
+    "url": "https://github.com/mdadeel/Keyora",
+    "description": "Free Bangla and Banglish keyboard for Android with Avro transliteration, swipe typing, autocorrect, a clipboard manager and 41 themes; private, offline, with no ads or tracking",
+    "license": "GPL-3.0",
+    "bd_connection": {
+      "tier": "A",
+      "evidence": "https://github.com/mdadeel (Chattogram, Bangladesh)"
+    },
+    "section": "developer-tools",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "name": "Nokshi Keyboard",
   "url": "https://github.com/saha-likhon/Nokshi-Keyboard",
   "description": "Free, ad-free Bengali keyboard for Android with Avro phonetic, Jatiya and Probhat layouts, themes, glide typing, GIFs and voice typing",
   "license": "Apache-2.0",
