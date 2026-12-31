@@ -1908,18 +1908,6 @@
     "last_verified": "2026-11-06"
   },
   {
-    "name": "JS Arena",
-    "url": "https://github.com/Mostafijemon24/JS-Arena",
-    "description": "Bangla-first interactive JavaScript learning platform: 44-skill tree with lessons, quizzes, debugging challenges and interview prep.",
-    "license": "unspecified",
-    "bd_connection": {
-      "tier": "C",
-      "evidence": "বাংলা lessons, quizzes and interview questions for Bangla-speaking learners"
-    },
-    "section": "education",
-    "last_verified": "2026-11-06"
-  },
-  {
     "name": "TuitionHub",
     "url": "https://github.com/Razia-rosie/Tution-Hub",
     "description": "Verified tutoring marketplace for Bangladesh: tutor and coaching-centre discovery, demo classes, schedules, homework, grades, diaries.",

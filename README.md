@@ -20,7 +20,7 @@ openly in the [verification queue](docs/verification-queue.md) instead of being 
 Items that went unmaintained move to [legacy.md](legacy.md) — still useful, honestly
 labelled with last-activity dates, never silently deleted.
 
-**404 verified entries · 14 sections · list CC0-1.0** — every link checked live, every
+**403 verified entries · 14 sections · list CC0-1.0** — every link checked live, every
 Bangladesh connection evidenced, every licence stated as published.
 
 Maintained by [Rana Khan](https://github.com/RanaKhan77). Contributions welcome — see
@@ -490,7 +490,6 @@ Logistics, couriers and anti-fraud:
 - [Bangla GPT APP](https://github.com/tanviruchahs2580/Bangla-GPT-APP) - NCTB-grounded Bangla AI tutor platform with five roles, streaming tutor chat, quizzes, school tenancy, child-safety moderation and PWA. MIT.
 - [FormBondhu (ফর্মবন্ধু)](https://github.com/ai-naymul/formbondhu) - Photograph a filled university form or dorkhast; open-weights Gemma finds what will get it rejected and explains each fix in Bangla/English. MIT.
 - [TypeWithLearn (TypeLingo)](https://github.com/atikurrahmanxm/typelingo-learning-zone) - English-learning and touch-typing web platform with 3,000+ practice sentences, 130+ speed passages and Bengali translations. ⚠️ No licence file.
-- [JS Arena](https://github.com/Mostafijemon24/JS-Arena) - Bangla-first interactive JavaScript learning platform: 44-skill tree with lessons, quizzes, debugging challenges and interview prep. ⚠️ No licence file.
 - [TuitionHub](https://github.com/Razia-rosie/Tution-Hub) - Verified tutoring marketplace for Bangladesh: tutor and coaching-centre discovery, demo classes, schedules, homework, grades, diaries. ⚠️ No licence file.
 - [Bengal Unfolded](https://github.com/Cipher-Text/bengal-unfolded) - Bilingual Bangla/English digital history of Bengal: 3,800+ structured event files with timelines and quotes, from Gangaridai onward. ⚠️ No licence file.
 - [Boi Mohol (বই মহল)](https://github.com/TahsinAPrthib/Boimohol) - Bangla-first reading platform: book discovery with 'start here' picks, shelves, reviews, free public-domain PDFs and book exchange. ⚠️ No licence file.
