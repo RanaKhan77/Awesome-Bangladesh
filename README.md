@@ -233,6 +233,7 @@ NLP toolkits and models:
 - [indicf5-bangla-tts](https://huggingface.co/ehzawad/indicf5-bangla-tts) - IndicF5-based Bangla text-to-speech from a Bangladesh-based researcher. ⚠️ Gated download, non-commercial research licence.
 - [whisper-large-v3-turbo-bn-BD](https://huggingface.co/ehzawad/whisper-large-v3-turbo-bn-BD) - Whisper large-v3-turbo fine-tune for Bangla (Bangladesh). ⚠️ Gated download, non-commercial research licence.
 - [Qwen3-ASR-1.7B-bn-BD](https://huggingface.co/ehzawad/Qwen3-ASR-1.7B-bn-BD) - Compact Qwen3 ASR fine-tune for Bangla. ⚠️ Gated download, non-commercial research licence.
+- [Bangla Humanizer](https://github.com/mdanikhasan-me/bangla-humanizer) - AI writing skill, Python script and punctuation checker, and MCP server for natural Bangladeshi Bangla (bn-BD) and Banglish conversion. MIT.
 - [BanglaLLM (Hugging Face org)](https://huggingface.co/BanglaLLM) - Bangladesh-led org behind the BanglaLLama family, BanglaSafe, bangla-alpaca-orca and 30+ open Bangla models and datasets.
 
 Dates, numbers and text utilities:
