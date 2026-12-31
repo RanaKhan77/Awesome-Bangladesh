@@ -63,7 +63,7 @@ scope and eligibility rules first.
 - [BornoFree (বর্ণফ্রি)](https://github.com/maruf7705/BornoFree) - Pure-Rust Bengali typing engine and input method for Windows and Arch Linux, no legacy .NET dependencies. MIT.
 - [Humming Keyboard](https://github.com/muhib-karim/humming-keyboard) - Privacy-first Android keyboard with offline voice typing and Avro/Ridmik-style Bangla phonetic typing. Apache-2.0.
 - [Nokshi Keyboard](https://github.com/saha-likhon/Nokshi-Keyboard) - Free, ad-free Bengali keyboard for Android with Avro phonetic, Jatiya and Probhat layouts, 160 themes, glide typing, GIFs and voice typing. Apache-2.0.
-- [Keyora](https://github.com/mdadeel/Keyora) - Free Bangla and Banglish keyboard for Android with Avro transliteration, swipe typing, autocorrect, a clipboard manager and 41 themes; private, offline, with no ads or tracking. GPL-3.0.-
+- [Keyora](https://github.com/mdadeel/Keyora) - Free Bangla and Banglish keyboard for Android with Avro transliteration, swipe typing, autocorrect, a clipboard manager and 41 themes; private, offline, with no ads or tracking. GPL-3.0.
 - [BanglaFlow (বাংলাফ্লো)](https://github.com/MillatSakib/BanglaFlow-Bangla-Phonetic-Keyboard-for-linux) - Native Bengali phonetic input method for Linux (IBus/GNOME) with a longest-match phonetic tokenizer. GPL-3.0.
 - [ToolGhor (টুলঘর)](https://github.com/ashifurrahmanbadhon/toolghor) - 27 in-browser tools (PDF, image, QR, calculators) in a privacy-first Next.js site with Bangla/English UI. MIT.
 - [Savx F4 WiFi Logger](https://github.com/Jewel-iitdu/savx-inverter-wifi-logger) - ESP32-S3 firmware plus web app that logs Savx F4 solar inverter data (sold in BD) with Bangla Telegram alerts. MIT.
