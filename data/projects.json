@@ -2447,4 +2447,17 @@
     "section": "bangla-nlp",
     "last_verified": "2026-12-31"
   }
+,
+  {
+    "name": "Panic Support",
+    "url": "https://github.com/hasan2733/panic-support-website",
+    "description": "Free panic and anxiety support PWA in Bangla and English, with breathing and grounding exercises; not a substitute for professional care.",
+    "license": "MIT",
+    "bd_connection": {
+      "tier": "A",
+      "evidence": "https://github.com/hasan2733 (Tangail)"
+    },
+    "section": "everyday-apps",
+    "last_verified": "2027-01-01"
+  }
 ]
