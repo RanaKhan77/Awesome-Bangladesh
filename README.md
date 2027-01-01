@@ -537,6 +537,7 @@ Communities and organisations:
 - [Newspaper Office Management](https://github.com/mmrtonmoybd/newspaper-office-management) - Laravel back-office for newspaper offices: advertisement registers, Bangla cash books, press materials and circulation, with permissions. ⚠️ No licence file.
 - [MessMate BD](https://github.com/Majortarif/messmate-bd) - All-in-one PWA for bachelors in Dhaka: mess (shared housing) management, money tracking and housing search, in Bangla and English. ⚠️ No licence file.
 - [90s Kid BD (নব্বইয়ের শিশু)](https://github.com/dhrupo/90skidbd) - Bangla nostalgia checklist of 1990s Bangladesh: tick 60 memories in 6 chapters, get a shareable SSC-style marksheet, challenge friends. ⚠️ No licence file.
+- [Panic Support](https://github.com/hasan2733/panic-support-website) - Free panic and anxiety support PWA in Bangla and English (live at anotherpanicattack.web.app), with breathing and grounding exercises; not a substitute for professional care. MIT.
 
 ## 🏪 Developer services (not open)
 
