@@ -2446,5 +2446,17 @@
     },
     "section": "bangla-nlp",
     "last_verified": "2026-12-31"
+  },
+  {
+    "name": "banglatok",
+    "url": "https://github.com/iamaber/banglatok",
+    "description": "Fast, lossless subword BPE/Unigram tokenizer for Bangla, Banglish, English, and code-mixed text in Go and Python with zero Python runtime dependencies and Hugging Face parity",
+    "license": "MIT",
+    "bd_connection": {
+      "tier": "A",
+      "evidence": "https://github.com/iamaber (Dhaka, Bangladesh)"
+    },
+    "section": "bangla-nlp",
+    "last_verified": "2027-01-02"
   }
 ]
