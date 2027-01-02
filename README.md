@@ -229,6 +229,7 @@ NLP toolkits and models:
 - [avro-bangla-autocorrect-dictionary-enriched](https://github.com/afnan-hossain/avro-bangla-autocorrect-dictionary-enriched) - Enriched Avro autocorrect dictionary. ⚠️ No licence file.
 - [laya-bangla](https://github.com/shamspias/laya-bangla) - Bangla-first LLM routing layer. Apache-2.0.
 - [bangla-embed-e5-small-banglish](https://huggingface.co/kazalbrur/bangla-embed-e5-small-banglish) - Bangla/Banglish sentence embeddings. MIT.
+- [banglatok](https://github.com/iamaber/banglatok) - Fast, lossless subword BPE/Unigram tokenizer for Bangla, Banglish, English, and code-mixed text in Go and Python with zero Python runtime dependencies and Hugging Face parity. MIT (code) / CC-BY-SA-4.0 (bundled models).
 - [bangla-asr-conformer-120m-dialects](https://huggingface.co/kazalbrur/bangla-asr-conformer-120m-dialects) - Dialect-aware Bangla speech recognition. Apache-2.0.
 - [indicf5-bangla-tts](https://huggingface.co/ehzawad/indicf5-bangla-tts) - IndicF5-based Bangla text-to-speech from a Bangladesh-based researcher. ⚠️ Gated download, non-commercial research licence.
 - [whisper-large-v3-turbo-bn-BD](https://huggingface.co/ehzawad/whisper-large-v3-turbo-bn-BD) - Whisper large-v3-turbo fine-tune for Bangla (Bangladesh). ⚠️ Gated download, non-commercial research licence.
